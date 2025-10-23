@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dbf0189c83b03210913fffefeeaad3a3" label="Topic" max_length="40" name="x_1843515_traini_1_topic" type="collection">
+        <element display="true" label="Name" max_length="40" name="name" type="string"/>
+        <element label="Unit" max_length="32" name="unit" reference="x_1843515_traini_1_topic" type="reference"/>
+        <index name="index">
+            <element name="unit"/>
+        </index>
+    </element>
+</database>

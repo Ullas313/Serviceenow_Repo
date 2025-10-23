@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update node_type="sys_portal_page" unload_date="2025-10-23 15:02:54">
+    <sys_portal_page action="INSERT_OR_UPDATE">
+        <layout display_value="layout_2_across">f6defafa0a0a0b12000d5016bd12ff06</layout>
+        <order/>
+        <read_roles/>
+        <roles/>
+        <selectable>false</selectable>
+        <sys_class_name>sys_portal_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-21 17:11:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7268bca483b87210913fffefeeaad34b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>catalog_training_catalog</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Content Management'" source="x_1843515_traini_1">3b7f841c83b03210913fffefeeaad3cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management'">3b7f841c83b03210913fffefeeaad3cd</sys_scope>
+        <sys_update_name>sys_portal_page_7268bca483b87210913fffefeeaad34b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-21 17:11:41</sys_updated_on>
+        <title>catalog_training_catalog</title>
+        <user/>
+        <view>catalog_training_catalog</view>
+        <related_items_node>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone>dropzone0</dropzone>
+                <offset>1</offset>
+                <page display_value="catalog_training_catalog">7268bca483b87210913fffefeeaad34b</page>
+                <summary/>
+                <sys_created_by>admin</sys_created_by>
+                <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                <sys_id>e29a7c6883b87210913fffefeeaad3c5</sys_id>
+                <sys_mod_count>0</sys_mod_count>
+                <sys_updated_by>admin</sys_updated_by>
+                <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>fromHome</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>629a7c6883b87210913fffefeeaad3c6</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>macro</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>669a7c6883b87210913fffefeeaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>sc_catalog_homepage_category_item</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>catalog</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>669a7c6883b87210913fffefeeaad3c6</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>d9583ca483b87210913fffefeeaad3bc</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>6a9a7c6883b87210913fffefeeaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>com.glideapp.servicecatalog.RenderCategory</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_link_class</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>6a9a7c6883b87210913fffefeeaad3c6</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>category_title_link</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>render_title</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>6e9a7c6883b87210913fffefeeaad3c5</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_link</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>6e9a7c6883b87210913fffefeeaad3c6</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>com.glideapp.servicecatalog_category_view.do?v=1&amp;amp;sysparm_parent=a17830e483b87210913fffefeeaad34b&amp;amp;sysparm_catalog=d9583ca483b87210913fffefeeaad3bc&amp;amp;sysparm_catalog_view=catalog_training_catalog</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>729a7c6883b87210913fffefeeaad3c7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>Training Hardware</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>catalog_view</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>729a7c6883b87210913fffefeeaad3c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>catalog_training_catalog</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>current_page</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>769a7c6883b87210913fffefeeaad3c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>7268bca483b87210913fffefeeaad34b</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>type</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>f69a7c6883b87210913fffefeeaad3c7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>category</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">e29a7c6883b87210913fffefeeaad3c5</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>fa9a7c6883b87210913fffefeeaad3c7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>a17830e483b87210913fffefeeaad34b</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone>dropzone0</dropzone>
+                <offset>0</offset>
+                <page display_value="catalog_training_catalog">7268bca483b87210913fffefeeaad34b</page>
+                <summary/>
+                <sys_created_by>admin</sys_created_by>
+                <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                <sys_id>ea9a746883b87210913fffefeeaad34d</sys_id>
+                <sys_mod_count>0</sys_mod_count>
+                <sys_updated_by>admin</sys_updated_by>
+                <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>type</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>629a7c6883b87210913fffefeeaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>category</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>669a7c6883b87210913fffefeeaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>bb88b0e483b87210913fffefeeaad36e</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>macro</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>6e9a746883b87210913fffefeeaad34d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>sc_catalog_homepage_category_item</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>e29a7c6883b87210913fffefeeaad3c2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>com.glideapp.servicecatalog.RenderCategory</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_link_class</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>e29a7c6883b87210913fffefeeaad3c3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>category_title_link</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>render_title</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>e69a7c6883b87210913fffefeeaad3c2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>false</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title_link</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>e69a7c6883b87210913fffefeeaad3c3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>com.glideapp.servicecatalog_category_view.do?v=1&amp;amp;sysparm_parent=bb88b0e483b87210913fffefeeaad36e&amp;amp;sysparm_catalog=d9583ca483b87210913fffefeeaad3bc&amp;amp;sysparm_catalog_view=catalog_training_catalog</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>fromHome</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>ea9a7c6883b87210913fffefeeaad3c2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>ea9a7c6883b87210913fffefeeaad3c3</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>Training Help</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>catalog_view</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>ea9a7c6883b87210913fffefeeaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>catalog_training_catalog</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>catalog</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>ee9a7c6883b87210913fffefeeaad3c2</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>d9583ca483b87210913fffefeeaad3bc</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>current_page</name>
+                        <portal_section display_value="Created 2025-10-21 10:21:14">ea9a746883b87210913fffefeeaad34d</portal_section>
+                        <sys_created_by>admin</sys_created_by>
+                        <sys_created_on>2025-10-21 17:21:14</sys_created_on>
+                        <sys_id>ee9a7c6883b87210913fffefeeaad3c4</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>admin</sys_updated_by>
+                        <sys_updated_on>2025-10-21 17:21:14</sys_updated_on>
+                        <value>7268bca483b87210913fffefeeaad34b</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+        </related_items_node>
+    </sys_portal_page>
+</record_update>
